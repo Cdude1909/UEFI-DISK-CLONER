@@ -4,8 +4,8 @@
 #include <stdbool.h>  // Needed for 'bool'
 
 // Buffer sizes
-#define CLONE_BUFFER_SIZE    (128ULL * 1024 * 1024)  // 64MB for cloning
-#define HASH_BUFFER_SIZE     (128ULL * 1024 * 1024) // 128MB for verification
+#define CLONE_BUFFER_SIZE    (128ULL * 1024 * 1024)  // X MB for cloning - currently, 128 which is enough even for NVMEs
+#define HASH_BUFFER_SIZE     (128ULL * 1024 * 1024) // 128MB for verification - HASH
 #define GPT_BACKUP_SECTORS   33
 #define BAR_WIDTH            30
 #define PROGRESS_INTERVAL    (500ULL * 1024 * 1024) // Update every 500MB
